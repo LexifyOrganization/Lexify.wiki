@@ -1,1 +1,0 @@
-![](https://image.noelshack.com/fichiers/2018/13/7/1522546511-lexify-poster-4.jpg)
