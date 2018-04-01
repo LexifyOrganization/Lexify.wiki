@@ -1,1 +1,1 @@
-![](https://lh5.googleusercontent.com/bTLpvyPZQv3QpfEcnGtFPgGz4smG18QE8IyLWQUJXQg48VQaSiaX-cVHfUPOv4ik2sOVmNjApsq19oIr378v=w1366-h598-rw)
+![](https://image.noelshack.com/fichiers/2018/13/7/1522546441-workflow-1.jpg)
